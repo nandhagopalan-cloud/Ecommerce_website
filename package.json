@@ -1,0 +1,21 @@
+{
+  "name": "ecommerce-website",
+  "version": "1.0.0",
+  "description": "E-Commerce website with Node.js, Express, MySQL, and Elasticsearch",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.6.0",
+    "bcrypt": "^6.0.0",
+    "body-parser": "^1.20.3",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "express-session": "^1.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.3",
+    "nodemon": "^2.0.20"
+  }
+}
